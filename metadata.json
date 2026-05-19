@@ -1,0 +1,6 @@
+{
+  "name": "Sócrates Barber Shop",
+  "description": "Premium barber shop in Arequipa, Yanahuara. Excellence and precision with a classic touch.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
